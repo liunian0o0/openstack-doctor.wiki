@@ -28,13 +28,13 @@ Welcome to the openstack-doctor wiki!
 
 ## 创建以下项目：
 
-openstack（总项目，调用各组件子接口完成一系列的检查）
+* openstack（总项目，调用各组件子接口完成一系列的检查）
 
-nova
+* nova
 
-cinder
+* cinder
 
-neutron
+* neutron
 
 ## 架构
 
