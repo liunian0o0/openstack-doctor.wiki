@@ -25,5 +25,7 @@ Welcome to the openstack-doctor wiki!
 * neutron
 
 ## 架构
-
 不成熟时，使用shell语言，成熟后，纳入规范管理。
+
+## 使用的组件
+clustershell
