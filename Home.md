@@ -1,8 +1,8 @@
 Welcome to the openstack-doctor wiki!
 
-# 创建项目的初衷：
+## 创建项目的初衷：
 
-# 设计思想：
+## 设计思想：
 
 * 简洁，简洁，简洁
 
@@ -10,11 +10,11 @@ Welcome to the openstack-doctor wiki!
 
 * ﻿面向过程
 
-# 目的：
+## 目的：
 
     快速，高效的排查openstack中遇到的各种错误。
 
-# 包含的操作：
+## 包含的操作：
 
 * 批量重启服务
 
@@ -26,7 +26,7 @@ Welcome to the openstack-doctor wiki!
 
 * 组件内部错误定位（把创建虚拟机一个操作，划分成很小的单元，出错后，分析）
 
-# 创建以下项目：
+## 创建以下项目：
 
 openstack（总项目，调用各组件子接口完成一系列的检查）
 
@@ -36,6 +36,6 @@ cinder
 
 neutron
 
-# 架构
+## 架构
 
 不成熟时，使用shell语言，成熟后，纳入规范管理。
